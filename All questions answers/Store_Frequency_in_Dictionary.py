@@ -19,8 +19,8 @@ for i in m:
     else:
         result.append(0)
 
-# print(m)        
-# print(result)                         # TC = o(n+m)   SC = o(1)
+print(m)        
+print(result)                         # TC = o(n+m)   SC = o(1)
 
 
 
@@ -79,5 +79,5 @@ for i in t:
     index = ascii_val - 97
     result3.append(hash_list[index])
 
-print(t)
-print(result3)                        # TC = o(n+m)   SC = o(1)
+# print(t)
+# print(result3)                        # TC = o(n+m)   SC = o(1)
